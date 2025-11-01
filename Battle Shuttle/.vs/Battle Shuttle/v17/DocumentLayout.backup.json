@@ -1,0 +1,429 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\Battle Shuttle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|d:\\unity\\battle shuttle\\assets\\scripts\\spawnerenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnerenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\bosspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bosspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\finalboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\finalboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\bosswithlifes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bosswithlifes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\shuttlefire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shuttlefire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\shuttlemove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shuttlemove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\objdamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objdamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\spawnlaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnlaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\soundtracks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\soundtracks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\enemyshuttel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyshuttel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\bonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\spawnbonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnbonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\levelselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levelselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\gameover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gameover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\pluginyourgames\\modules\\leaderboards\\scripts\\leaderboardyg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\pluginyourgames\\modules\\leaderboards\\scripts\\leaderboardyg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\volumesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\volumesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\justad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\justad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\ostspeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ostspeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\gamemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\gamemode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\damagelaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\damagelaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\stars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\stars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|D:\\Unity\\Battle Shuttle\\assets\\scripts\\pause.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{166D481F-3AE3-314A-6E2D-557AA8E22E51}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pause.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Shop.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Shop.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Shop.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Shop.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Shop.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:22:45.487Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Score.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Score.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Score.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Score.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Score.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBoAAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:15:02.923Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShuttleFire.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\ShuttleFire.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ShuttleFire.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\ShuttleFire.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ShuttleFire.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowGkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:14:39.593Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShuttleMove.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\ShuttleMove.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ShuttleMove.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\ShuttleMove.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ShuttleMove.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:45:12.721Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ObjDamage.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\ObjDamage.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ObjDamage.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\ObjDamage.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ObjDamage.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAA0wCkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:21:08.427Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BossWithLifes.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\BossWithLifes.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BossWithLifes.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\BossWithLifes.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BossWithLifes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T05:36:01.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SpawnerEnemies.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\SpawnerEnemies.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnerEnemies.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\SpawnerEnemies.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnerEnemies.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwCAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:57:37.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FinalBoss.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\FinalBoss.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FinalBoss.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\FinalBoss.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FinalBoss.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwBAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T22:03:56.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bosspawner.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Bosspawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bosspawner.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Bosspawner.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bosspawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T15:18:05.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "JustAD.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\JustAD.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\JustAD.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\JustAD.cs",
+              "RelativeToolTip": "Assets\\Scripts\\JustAD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T17:56:19.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SpawnLaser.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\SpawnLaser.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnLaser.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\SpawnLaser.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnLaser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T08:49:32.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Soundtracks.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Soundtracks.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Soundtracks.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Soundtracks.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Soundtracks.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T21:42:15.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EnemyShuttel.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\EnemyShuttel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyShuttel.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\EnemyShuttel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyShuttel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T17:52:05.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "VolumeSystem.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\VolumeSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VolumeSystem.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\VolumeSystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VolumeSystem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:20:06.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Bonus.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Bonus.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bonus.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Bonus.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bonus.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowBoAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:20:43.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SpawnBonus.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\SpawnBonus.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnBonus.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\SpawnBonus.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnBonus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T04:02:10.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GameMode.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\GameMode.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameMode.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\GameMode.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:39:43.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GameOver.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\GameOver.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameOver.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\GameOver.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameOver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T18:24:10.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LevelSelect.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\LevelSelect.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelSelect.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\LevelSelect.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelSelect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T14:31:56.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LeaderboardYG.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\PluginYourGames\\Modules\\Leaderboards\\Scripts\\LeaderboardYG.cs",
+              "RelativeDocumentMoniker": "Assets\\PluginYourGames\\Modules\\Leaderboards\\Scripts\\LeaderboardYG.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\PluginYourGames\\Modules\\Leaderboards\\Scripts\\LeaderboardYG.cs",
+              "RelativeToolTip": "Assets\\PluginYourGames\\Modules\\Leaderboards\\Scripts\\LeaderboardYG.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T19:02:16.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Record.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Record.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Record.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Record.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Record.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:18:51.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OstSpeed.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\OstSpeed.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\OstSpeed.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\OstSpeed.cs",
+              "RelativeToolTip": "Assets\\Scripts\\OstSpeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:07:23.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DamageLaser.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\DamageLaser.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DamageLaser.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\DamageLaser.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DamageLaser.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T22:23:50.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Stars.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Stars.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Stars.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Stars.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Stars.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T22:12:08.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Pause.cs",
+              "DocumentMoniker": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Pause.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Pause.cs",
+              "ToolTip": "D:\\Unity\\Battle Shuttle\\Assets\\Scripts\\Pause.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Pause.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T21:42:29.66Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

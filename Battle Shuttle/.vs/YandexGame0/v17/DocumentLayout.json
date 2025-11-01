@@ -1,0 +1,359 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\YandexGame0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\damagelaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\damagelaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\shuttlefire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shuttlefire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|d:\\unity\\yandexgame0\\assets\\scripts\\objdamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\objdamage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\spawnerenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnerenemies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\shuttlemove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\shuttlemove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\volumesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\volumesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\spawnlaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnlaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\spawnbonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spawnbonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\ostspeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ostspeed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\stars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\stars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Unity\\YandexGame0\\Assets\\Scripts\\RandomStars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\RandomStars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\soundtracks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\soundtracks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Unity\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\Pause.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\pause.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pause.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\bonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bonus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|D:\\Unity\\YandexGame0\\assets\\scripts\\enemyshuttel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B82CF-04D2-9F9A-4632-0DB6D6F23404}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemyshuttel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Unity\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\AimPlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Unity\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\RotateAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Score.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Score.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Score.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Score.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Score.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T16:06:07.115Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SpawnerEnemies.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\SpawnerEnemies.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnerEnemies.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\SpawnerEnemies.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnerEnemies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:37:46.535Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Shop.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Shop.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Shop.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Shop.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Shop.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:46:50.974Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DamageLaser.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\DamageLaser.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DamageLaser.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\DamageLaser.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DamageLaser.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T15:33:46.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ObjDamage.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\ObjDamage.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ObjDamage.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\ObjDamage.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ObjDamage.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwGgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T12:52:26.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Record.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Record.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Record.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Record.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Record.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T16:06:59.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VolumeSystem.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\VolumeSystem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\VolumeSystem.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\VolumeSystem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\VolumeSystem.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T14:44:42.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShuttleMove.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\ShuttleMove.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ShuttleMove.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\ShuttleMove.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ShuttleMove.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:53:29.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShuttleFire.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\ShuttleFire.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ShuttleFire.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\ShuttleFire.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ShuttleFire.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowF4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T17:51:59.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Pause.cs",
+              "DocumentMoniker": "D:\\Unity\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\Pause.cs",
+              "RelativeDocumentMoniker": "..\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\Pause.cs",
+              "ToolTip": "D:\\Unity\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\Pause.cs",
+              "RelativeToolTip": "..\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\Pause.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T15:38:40.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Bonus.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Bonus.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Bonus.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Bonus.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Bonus.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T12:13:35.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OstSpeed.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\OstSpeed.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\OstSpeed.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\OstSpeed.cs",
+              "RelativeToolTip": "Assets\\Scripts\\OstSpeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:09:44.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SpawnLaser.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\SpawnLaser.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnLaser.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\SpawnLaser.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnLaser.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T15:43:57.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SpawnBonus.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\SpawnBonus.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SpawnBonus.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\SpawnBonus.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SpawnBonus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T15:01:47.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Stars.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Stars.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Stars.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Stars.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Stars.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:25:19.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Soundtracks.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Soundtracks.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Soundtracks.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Soundtracks.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Soundtracks.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T08:40:08.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RandomStars.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\RandomStars.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\RandomStars.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\RandomStars.cs",
+              "RelativeToolTip": "Assets\\Scripts\\RandomStars.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T09:23:01.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EnemyShuttel.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\EnemyShuttel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\EnemyShuttel.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\EnemyShuttel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\EnemyShuttel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:37:43.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Pause.cs",
+              "DocumentMoniker": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Pause.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Pause.cs",
+              "ToolTip": "D:\\Unity\\YandexGame0\\Assets\\Scripts\\Pause.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Pause.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T17:54:17.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RotateAI.cs",
+              "DocumentMoniker": "D:\\Unity\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\RotateAI.cs",
+              "RelativeDocumentMoniker": "..\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\RotateAI.cs",
+              "ToolTip": "D:\\Unity\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\RotateAI.cs",
+              "RelativeToolTip": "..\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\RotateAI.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T17:34:34.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AimPlayer.cs",
+              "DocumentMoniker": "D:\\Unity\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\AimPlayer.cs",
+              "RelativeDocumentMoniker": "..\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\AimPlayer.cs",
+              "ToolTip": "D:\\Unity\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\AimPlayer.cs",
+              "RelativeToolTip": "..\\BattlePenguin\\BattlePenguin\\Assets\\Scripts\\AimPlayer.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T17:00:13.57Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
